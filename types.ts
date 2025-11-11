@@ -1,0 +1,8 @@
+
+export enum AppState {
+  WELCOME,
+  FIRST_CHOICE,
+  SAD_RABBIT_TRANSITION,
+  SECOND_CHANCE,
+  HAPPY_ENDING,
+}
